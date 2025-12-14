@@ -1,0 +1,4 @@
+[2025-12-14 13:53:33] Action: list
+[2025-12-14 13:53:37] Buffer: {"status":"success","data":[{"id":1,"nama_ujian":"matematika Q1","kuartal":1,"url_form":"https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSek_CVXKxDvXAMTzXAbC6yYtrHJt6n-1zE3v2QyZTHypqA73A\/viewform?usp=header","icon":"\ud83d\udcdd","warna_bg":"#f1f1f1","warna_icon":"#000000"}]}
+[2025-12-14 13:57:45] Action: list
+[2025-12-14 13:57:50] Buffer: {"status":"success","data":[{"id":1,"nama_ujian":"matematika Q1","kuartal":1,"url_form":"https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSek_CVXKxDvXAMTzXAbC6yYtrHJt6n-1zE3v2QyZTHypqA73A\/viewform?usp=header","icon":"\ud83d\udcdd","warna_bg":"#f1f1f1","warna_icon":"#000000"}]}
